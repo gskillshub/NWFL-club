@@ -1,0 +1,64 @@
+{% extends 'main.html' %}
+{% load static %}
+
+
+
+{% block body %}
+      <!--end::Sidebar-->
+      <!--begin::App Main-->
+      <div class="container">
+        <div class="row m-4">
+          <div class="col-md-6 offset-6">
+           
+          Registration countdown  <div id="countdown"> 00:00:00</div>
+          </div>
+        </div>
+          <div class="row mb-5">
+            <div class="col-md-6">
+                <h2 class="text-center">Officials</h2>
+                <div class="row">
+                  <div class="col-md-6 offset-3">
+                      <div class="card">
+                          <img class="card-img-top" src="{% static 'assets/img/pngtree-football.png' %}" alt="Card image cap" height="300">
+                    
+                          <div class="card-footer">
+                            <div class="d-grid gap-2">
+                                <a href="{% url 'clubofficial' %}" class="btn btn-primary btn-lg">View Officials</a>
+                            </div>
+                            
+                          </div>
+                        </div>
+                  </div>
+                </div>
+                
+            </div>
+            
+
+
+            <div class="col-md-6">
+                <h2 class="text-center">Players</h2>
+                <div class="row">
+                  <div class="col-md-6 offset-3">
+                      <div class="card">
+                          <img class="card-img-top" src="{% static 'assets/img/woman-soccer.webp' %}" alt="Card image cap" height="300">
+                        
+                          <div class="card-footer">
+                            <div class="d-grid gap-2">
+                                <a href="{% url 'clubplayers' %}" class="btn btn-primary btn-lg">View Players</a>
+                            </div>
+                            
+                          </div>
+                        </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+      </div>
+   
+     
+      
+      
+
+{% endblock body %}
+
+    
